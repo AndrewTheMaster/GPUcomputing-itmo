@@ -1,0 +1,25 @@
+Internal ctest changing into directory: /home/andrew/Documents/itmo/lab3/NVIDIA/build-recheck
+Test project /home/andrew/Documents/itmo/lab3/NVIDIA/build-recheck
+    Start 1: CPU_SELF_CHECK
+1/5 Test #1: CPU_SELF_CHECK ...................   Passed    0.03 sec
+    Start 2: Reference
+2/5 Test #2: Reference ........................   Passed    0.57 sec
+    Start 3: Naive
+3/5 Test #3: Naive ............................   Passed    0.58 sec
+    Start 4: Tiled
+4/5 Test #4: Tiled ............................   Passed    0.56 sec
+    Start 5: Registers
+5/5 Test #5: Registers ........................   Passed    0.61 sec
+
+100% tests passed, 0 tests failed out of 5
+
+Label Time Summary:
+Naive        =   0.58 sec*proc (1 test)
+Reference    =   0.57 sec*proc (1 test)
+Registers    =   0.61 sec*proc (1 test)
+Tiled        =   0.56 sec*proc (1 test)
+cpu          =   0.03 sec*proc (1 test)
+gpu          =   2.33 sec*proc (4 tests)
+reference    =   0.03 sec*proc (1 test)
+
+Total Test time (real) =   2.36 sec

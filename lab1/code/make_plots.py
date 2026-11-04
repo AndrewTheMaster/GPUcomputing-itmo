@@ -60,7 +60,7 @@ plt.close(fig)
 
 fig, ax = plt.subplots(figsize=(7.2, 4.3))
 ax.plot(w, l1_rate, "s-", label="L1-dcache miss rate", color="#2e7d32")
-ax.plot(w, cache_rate, "^-", label="cache miss rate (LLC)", color="#c62828")
+ax.plot(w, cache_rate, "^-", label="cache miss rate (perf)", color="#c62828")
 ax.plot(w, llc_rate, "d--", label="LLC-load miss rate", color="#6a1b9a")
 ax.set_xscale("log", base=2)
 ax.set_xlabel("Размер рабочего набора W, байт")

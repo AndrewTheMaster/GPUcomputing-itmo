@@ -1,0 +1,354 @@
+[ 25%] Building CUDA object CMakeFiles/device_info.dir/tools/device_info.cu.o
+[ 25%] Building CXX object CMakeFiles/cpu_selfcheck.dir/tools/cpu_selfcheck.cpp.o
+[ 37%] Linking CXX executable cpu_selfcheck
+[ 37%] Built target cpu_selfcheck
+[ 50%] Building CUDA object CMakeFiles/bench_matmul.dir/bench/bench_matmul.cu.o
+[ 62%] Linking CUDA executable tools/device_info
+[ 62%] Built target device_info
+[ 75%] Building CUDA object gtest/CMakeFiles/test_matmul.dir/matmul.cu.o
+ptxas info    : 44 bytes gmem, 352 bytes cmem[4]
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi32ELi4ELi4EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi32ELi4ELi4EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 80 registers, used 1 barriers, 8192 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 207.179 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi32ELi4ELi2EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi32ELi4ELi2EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 8192 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 129.957 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi32ELi4ELi1EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi32ELi4ELi1EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 8192 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 80.368 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi32ELi2ELi4EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi32ELi2ELi4EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 8192 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 104.576 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi32ELi2ELi2EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi32ELi2ELi2EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 8192 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 55.271 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi32ELi2ELi1EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi32ELi2ELi1EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 8192 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 49.635 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi32ELi1ELi4EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi32ELi1ELi4EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 57 registers, used 1 barriers, 8192 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 57.308 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi32ELi1ELi2EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi32ELi1ELi2EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 8192 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 47.418 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi32ELi1ELi1EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi32ELi1ELi1EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 54 registers, used 1 barriers, 8192 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 46.549 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi16ELi4ELi4EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi16ELi4ELi4EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 72 registers, used 1 barriers, 2048 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 94.384 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi16ELi4ELi2EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi16ELi4ELi2EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 2048 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 87.293 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi16ELi4ELi1EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi16ELi4ELi1EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 2048 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 41.996 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi16ELi2ELi4EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi16ELi2ELi4EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 2048 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 61.400 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi16ELi2ELi2EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi16ELi2ELi2EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 2048 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 51.944 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi16ELi2ELi1EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi16ELi2ELi1EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 54 registers, used 1 barriers, 2048 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 48.202 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi16ELi1ELi4EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi16ELi1ELi4EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 57 registers, used 1 barriers, 2048 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 54.642 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi16ELi1ELi2EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi16ELi1ELi2EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 54 registers, used 1 barriers, 2048 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 44.108 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi16ELi1ELi1EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi16ELi1ELi1EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 54 registers, used 1 barriers, 2048 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 32.904 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi8ELi4ELi4EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi8ELi4ELi4EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 72 registers, used 1 barriers, 512 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 83.209 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi8ELi4ELi2EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi8ELi4ELi2EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 512 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 49.400 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi8ELi4ELi1EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi8ELi4ELi1EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 512 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 50.332 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi8ELi2ELi4EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi8ELi2ELi4EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 512 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 54.503 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi8ELi2ELi2EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi8ELi2ELi2EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 512 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 36.899 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi8ELi2ELi1EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi8ELi2ELi1EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 55 registers, used 1 barriers, 512 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 33.818 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi8ELi1ELi4EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi8ELi1ELi4EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 59 registers, used 1 barriers, 512 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 38.769 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi8ELi1ELi2EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi8ELi1ELi2EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 55 registers, used 1 barriers, 512 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 36.126 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi8ELi1ELi1EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi8ELi1ELi1EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 55 registers, used 1 barriers, 512 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 30.962 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student17gemm_tiled_kernelILi32EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student17gemm_tiled_kernelILi32EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers, used 1 barriers, 8192 bytes smem, 364 bytes cmem[0]
+ptxas info    : Compile time = 14.443 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student17gemm_tiled_kernelILi16EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student17gemm_tiled_kernelILi16EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers, used 1 barriers, 2048 bytes smem, 364 bytes cmem[0]
+ptxas info    : Compile time = 15.500 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student17gemm_tiled_kernelILi8EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student17gemm_tiled_kernelILi8EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 1 barriers, 512 bytes smem, 364 bytes cmem[0]
+ptxas info    : Compile time = 12.971 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student17gemm_naive_kernelILi32EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student17gemm_naive_kernelILi32EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers, 364 bytes cmem[0]
+ptxas info    : Compile time = 20.840 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student17gemm_naive_kernelILi16EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student17gemm_naive_kernelILi16EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers, 364 bytes cmem[0]
+ptxas info    : Compile time = 18.492 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student17gemm_naive_kernelILi8EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student17gemm_naive_kernelILi8EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers, 364 bytes cmem[0]
+ptxas info    : Compile time = 19.753 ms
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200802_SM_50011EmptyKernelIvEEvv' for 'sm_50'
+ptxas info    : Function properties for _ZN3cub17CUB_200802_SM_50011EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 2 registers, used 0 barriers, 320 bytes cmem[0]
+ptxas info    : Compile time = 1.963 ms
+ptxas info    : 44 bytes gmem, 352 bytes cmem[4]
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi32ELi4ELi4EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi32ELi4ELi4EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 80 registers, used 1 barriers, 8192 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 211.541 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi32ELi4ELi2EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi32ELi4ELi2EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 8192 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 117.885 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi32ELi4ELi1EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi32ELi4ELi1EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 8192 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 69.980 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi32ELi2ELi4EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi32ELi2ELi4EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 8192 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 100.914 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi32ELi2ELi2EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi32ELi2ELi2EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 8192 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 75.469 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi32ELi2ELi1EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi32ELi2ELi1EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 8192 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 56.690 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi32ELi1ELi4EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi32ELi1ELi4EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 57 registers, used 1 barriers, 8192 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 75.778 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi32ELi1ELi2EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi32ELi1ELi2EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 8192 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 63.304 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi32ELi1ELi1EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi32ELi1ELi1EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 54 registers, used 1 barriers, 8192 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 48.663 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi16ELi4ELi4EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi16ELi4ELi4EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 72 registers, used 1 barriers, 2048 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 111.274 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi16ELi4ELi2EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi16ELi4ELi2EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 2048 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 75.061 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi16ELi4ELi1EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi16ELi4ELi1EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 2048 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 54.356 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi16ELi2ELi4EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi16ELi2ELi4EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 2048 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 89.969 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi16ELi2ELi2EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi16ELi2ELi2EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 2048 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 76.037 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi16ELi2ELi1EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi16ELi2ELi1EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 54 registers, used 1 barriers, 2048 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 63.291 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi16ELi1ELi4EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi16ELi1ELi4EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 57 registers, used 1 barriers, 2048 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 80.703 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi16ELi1ELi2EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi16ELi1ELi2EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 54 registers, used 1 barriers, 2048 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 58.655 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi16ELi1ELi1EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi16ELi1ELi1EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 54 registers, used 1 barriers, 2048 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 49.644 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi8ELi4ELi4EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi8ELi4ELi4EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 72 registers, used 1 barriers, 512 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 104.386 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi8ELi4ELi2EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi8ELi4ELi2EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 512 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 74.271 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi8ELi4ELi1EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi8ELi4ELi1EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 512 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 45.643 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi8ELi2ELi4EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi8ELi2ELi4EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 1 barriers, 512 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 56.950 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi8ELi2ELi2EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi8ELi2ELi2EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 512 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 49.902 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi8ELi2ELi1EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi8ELi2ELi1EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 55 registers, used 1 barriers, 512 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 42.572 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi8ELi1ELi4EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi8ELi1ELi4EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 59 registers, used 1 barriers, 512 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 50.082 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi8ELi1ELi2EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi8ELi1ELi2EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 55 registers, used 1 barriers, 512 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 44.418 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student21gemm_registers_kernelILi8ELi1ELi1EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student21gemm_registers_kernelILi8ELi1ELi1EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 55 registers, used 1 barriers, 512 bytes smem, 364 bytes cmem[0], 4 bytes cmem[2]
+ptxas info    : Compile time = 40.971 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student17gemm_tiled_kernelILi32EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student17gemm_tiled_kernelILi32EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers, used 1 barriers, 8192 bytes smem, 364 bytes cmem[0]
+ptxas info    : Compile time = 16.063 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student17gemm_tiled_kernelILi16EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student17gemm_tiled_kernelILi16EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers, used 1 barriers, 2048 bytes smem, 364 bytes cmem[0]
+ptxas info    : Compile time = 13.654 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student17gemm_tiled_kernelILi8EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student17gemm_tiled_kernelILi8EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 1 barriers, 512 bytes smem, 364 bytes cmem[0]
+ptxas info    : Compile time = 20.753 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student17gemm_naive_kernelILi32EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student17gemm_naive_kernelILi32EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers, 364 bytes cmem[0]
+ptxas info    : Compile time = 20.546 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student17gemm_naive_kernelILi16EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student17gemm_naive_kernelILi16EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers, 364 bytes cmem[0]
+ptxas info    : Compile time = 23.053 ms
+ptxas info    : Compiling entry function '_ZN12lab3_student17gemm_naive_kernelILi8EEEvPKfS2_Pfiiiff' for 'sm_50'
+ptxas info    : Function properties for _ZN12lab3_student17gemm_naive_kernelILi8EEEvPKfS2_Pfiiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers, 364 bytes cmem[0]
+ptxas info    : Compile time = 21.476 ms
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200802_SM_50011EmptyKernelIvEEvv' for 'sm_50'
+ptxas info    : Function properties for _ZN3cub17CUB_200802_SM_50011EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 2 registers, used 0 barriers, 320 bytes cmem[0]
+ptxas info    : Compile time = 3.119 ms
+[ 87%] Linking CUDA executable bench/bench_matmul
+[ 87%] Built target bench_matmul
+[100%] Linking CUDA executable test_matmul
+[100%] Built target test_matmul

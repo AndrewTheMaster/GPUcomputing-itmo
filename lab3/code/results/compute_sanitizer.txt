@@ -1,0 +1,236 @@
+========= COMPUTE-SANITIZER
+Running main() from /builddir/build/BUILD/gtest-1.15.2-build/googletest-1.15.2/googletest/src/gtest_main.cc
+Note: Google Test filter = GEMMTestSet/GEMMTestFloat.*/*
+[==========] Running 112 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 112 tests from GEMMTestSet/GEMMTestFloat
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/0
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/0 (197 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/1
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/1 (7 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/2
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/2 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/3
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/3 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/4
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/4 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/5
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/5 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/6
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/6 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/7
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/7 (30 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/8
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/8 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/9
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/9 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/10
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/10 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/11
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/11 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/12
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/12 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/13
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/13 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/14
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/14 (13 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/15
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/15 (21 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/16
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/16 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/17
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/17 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/18
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/18 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/19
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/19 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/20
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/20 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/21
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/21 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/22
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/22 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/23
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/23 (18 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/24
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/24 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/25
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/25 (59 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/26
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/26 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Reference/27
+[       OK ] GEMMTestSet/GEMMTestFloat.Reference/27 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/0
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/0 (10 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/1
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/1 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/2
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/2 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/3
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/3 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/4
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/4 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/5
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/5 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/6
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/6 (4 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/7
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/7 (89 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/8
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/8 (6 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/9
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/9 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/10
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/10 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/11
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/11 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/12
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/12 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/13
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/13 (4 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/14
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/14 (4 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/15
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/15 (88 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/16
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/16 (4 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/17
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/17 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/18
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/18 (4 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/19
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/19 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/20
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/20 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/21
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/21 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/22
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/22 (7 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/23
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/23 (85 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/24
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/24 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/25
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/25 (636 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/26
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/26 (6 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Naive/27
+[       OK ] GEMMTestSet/GEMMTestFloat.Naive/27 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/0
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/0 (5 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/1
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/1 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/2
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/2 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/3
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/3 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/4
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/4 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/5
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/5 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/6
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/6 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/7
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/7 (47 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/8
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/8 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/9
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/9 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/10
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/10 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/11
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/11 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/12
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/12 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/13
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/13 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/14
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/14 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/15
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/15 (44 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/16
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/16 (5 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/17
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/17 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/18
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/18 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/19
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/19 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/20
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/20 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/21
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/21 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/22
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/22 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/23
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/23 (38 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/24
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/24 (4 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/25
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/25 (282 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/26
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/26 (4 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Tiled/27
+[       OK ] GEMMTestSet/GEMMTestFloat.Tiled/27 (4 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/0
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/0 (4 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/1
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/1 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/2
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/2 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/3
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/3 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/4
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/4 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/5
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/5 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/6
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/6 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/7
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/7 (52 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/8
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/8 (4 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/9
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/9 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/10
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/10 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/11
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/11 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/12
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/12 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/13
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/13 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/14
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/14 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/15
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/15 (25 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/16
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/16 (5 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/17
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/17 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/18
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/18 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/19
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/19 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/20
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/20 (3 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/21
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/21 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/22
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/22 (2 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/23
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/23 (23 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/24
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/24 (4 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/25
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/25 (160 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/26
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/26 (8 ms)
+[ RUN      ] GEMMTestSet/GEMMTestFloat.Registers/27
+[       OK ] GEMMTestSet/GEMMTestFloat.Registers/27 (5 ms)
+[----------] 112 tests from GEMMTestSet/GEMMTestFloat (2264 ms total)
+
+[----------] Global test environment tear-down
+[==========] 112 tests from 1 test suite ran. (2264 ms total)
+[  PASSED  ] 112 tests.
+========= ERROR SUMMARY: 0 errors
