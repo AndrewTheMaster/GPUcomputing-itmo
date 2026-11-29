@@ -6,7 +6,7 @@
 **Университет:** Национальный исследовательский университет ИТМО<br>
 **Год:** 2026
 
-[Открыть оформленный PDF](report.pdf) · [Исходный код и сохранённые результаты](code/)
+[Открыть оформленный PDF](report.pdf) · [Редактируемый Word](report.docx) · [Исходный код и сохранённые результаты](code/)
 
 **Материалы:** [CUDA-реализация](code/nvidia/student/histogram.cuh) · [CSV серии](code/results/series.csv) · [протокол тестов](code/results/tests.xml) · [параметры машины](code/results/environment.txt)
 
@@ -134,7 +134,7 @@ Compute Sanitizer сообщил 0 ошибок при запуске тольк
 
 Программа bench_histogram измеряет три метрики. operation_ms - время вызова операции по часам CPU с ожиданием завершения GPU; device_ms - интервал CUDA Events вокруг операции; для CPU поле пустое. end_to_end_ms для GPU охватывает подготовку уже выделенных device-буферов, передачу входа, операцию и получение результата; для CPU оно совпадает с operation_ms. Выделение основных буферов, генерация данных, проверка и запись CSV находятся вне измеряемых интервалов. Реализации чередуются в одной сессии. Фоновая нагрузка и изменение частот всё равно могут влиять на разброс, поэтому выводы ниже опираются на повторы и медианы.
 
-Точное место таймеров в bench_histogram. Для GPU после gpu->upload() записывается CUDA-событие start, затем вызывается run_student или run_thrust, записывается stop и выполняется cudaEventSynchronize(stop). device_ms = cudaEventElapsedTime(start, stop) показывает интервал операций на устройстве, включая cudaMemsetAsync и ядро собственного варианта. operation_ms измеряется steady_clock от вызова GPU-операции до завершения ожидания stop; end_to_end_ms - от начала upload до конца download при заранее выделенных буферах. Для CPU steady_clock охватывает только run_cpu, и operation_ms = end_to_end_ms. Три прогрева не попадают в CSV, результаты измеряемых повторов проверяются после остановки таймеров. В сравнении CPU и GPU в разделе 10 используется end_to_end_ms; время GoogleTest для этого не подходит.
+Точное место таймеров в bench_histogram. Для GPU после gpu->upload() записывается CUDA-событие start, затем вызывается run_student или run_thrust, записывается stop и выполняется cudaEventSynchronize(stop). device_ms = cudaEventElapsedTime(start, stop) показывает интервал операций на устройстве, включая cudaMemsetAsync и ядро собственного варианта. operation_ms измеряется steady_clock от вызова GPU-операции до завершения ожидания stop; end_to_end_ms - от начала upload до конца download при заранее выделенных буферах. Для CPU steady_clock охватывает только run_cpu, и operation_ms = end_to_end_ms. Три прогрева не попадают в CSV, результаты измеряемых повторов проверяются после остановки таймеров. В сравнении CPU и GPU в разделе 9 используется end_to_end_ms; время GoogleTest для этого не подходит.
 
 Первый запуск выполнен при N = 65 536, B = 256, warmup 3, repeat 10:
 

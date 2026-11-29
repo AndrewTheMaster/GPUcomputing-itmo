@@ -179,18 +179,18 @@ def stage7():
         args = [DAXPY, str(N), str(repeats), str(stride), "double"]
         rec = {
             "N": N, "stride": stride, "repeats": repeats,
-            "pages": (N * 8) // 4096,
-            "accesses": (N // stride) * repeats,
+            "pages": (N + stride - 1) // stride,
+            "accesses": ((N + stride - 1) // stride) * repeats,
             "tlb": perf(G_TLB, args, repeat=5),
             "basic": perf(G_BASIC, args, repeat=5),
         }
         data.append(rec)
         print("  stage7 N=%-9d pages=%-8d dTLB-misses=%s" %
-              (N, (N * 8) // 4096, rec["tlb"].get("dTLB-load-misses")))
+              (N, rec["pages"], rec["tlb"].get("dTLB-load-misses")))
     # baseline stride=1
     args = [DAXPY, "10000000", "20", "1", "double"]
     baseline = {"N": 10_000_000, "stride": 1, "repeats": 20,
-                "pages": (10_000_000 * 8) // 4096,
+                "pages": (10_000_000 * 8 + 4095) // 4096,
                 "accesses": 10_000_000 * 20,
                 "tlb": perf(G_TLB, args, repeat=5),
                 "basic": perf(G_BASIC, args, repeat=5)}

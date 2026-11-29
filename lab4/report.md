@@ -6,7 +6,7 @@
 **Университет:** Национальный исследовательский университет ИТМО<br>
 **Год:** 2026
 
-[Открыть оформленный PDF](report.pdf) · [Исходный код и результаты](code/)
+[Открыть оформленный PDF](report.pdf) · [Редактируемый Word](report.docx) · [Исходный код и результаты](code/)
 
 **Материалы:** [CUDA-ядро](code/student/direct_conv.cu) · [Стенд измерения](code/src/gpu.cu#L273) · [Протокол GoogleTest](code/results/tests.xml) · [Протокол CTest](code/results/ctest.txt)
 
@@ -45,7 +45,7 @@
 
 Сохранённые протоколы относятся к ноутбуку с CPU Intel Core i7-4710HQ и NVIDIA GeForce GTX 860M (2 ГБ, compute capability 5.0). ОС - Fedora Linux 43, драйвер NVIDIA 580.196.07, CUDA Toolkit 12.9 (nvcc V12.9.86), cuDNN 8.9.7, CMake 3.31.11, GoogleTest 1.15.2. Собирали под sm_50 с g++-14 в качестве компилятора для nvcc. Версия 13.0 в выводе nvidia-smi относится к API драйвера. Установленный Toolkit и runtime имеют версию 12.9. [Протокол среды](code/results/environment.txt)
 
-Команды из корня ЛР4 для той же конфигурации CUDA и отдельно установленной cuDNN:
+Команды из каталога lab4/code для той же конфигурации CUDA и отдельно установленной cuDNN:
 
 ```bash
 export PATH="/usr/local/cuda/bin:$PATH"
