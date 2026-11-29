@@ -1,0 +1,11 @@
+Дата серии: 2026-11-29
+ОС: Fedora Linux 43 (Workstation), x86_64
+CPU: Intel Core i7-4710HQ
+GPU: NVIDIA GeForce GTX 860M, 2048 МиБ, compute capability 5.0
+Архитектура сборки: sm_50
+Драйвер NVIDIA: 580.196.07
+CUDA Toolkit: 12.9 (nvcc V12.9.86)
+CUDA runtime: 12.9
+cuDNN runtime и headers: 8.9.7
+CMake: 3.31.11
+GoogleTest: 1.15.2
