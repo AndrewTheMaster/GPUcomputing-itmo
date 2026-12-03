@@ -118,9 +118,8 @@ plt.close(fig)
 # ---------- Этап 7 ----------
 s7 = R["stage7"]
 rows = s7["data"]
-pages = [r["pages"] for r in rows]
+pages = [(r["N"] + r["stride"] - 1) // r["stride"] for r in rows]
 tlb_rate = [100 * r["tlb"]["dTLB-load-misses"] / r["tlb"]["dTLB-loads"] for r in rows]
-cpa7 = [cpa(r) for r in rows]
 
 fig, ax = plt.subplots(figsize=(7.2, 4.3))
 ax.plot(pages, tlb_rate, "o-", color="#c62828", linewidth=1.8, markersize=6)

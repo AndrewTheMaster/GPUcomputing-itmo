@@ -1,0 +1,6 @@
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN4lab447_GLOBAL__N__1dcc4b74_14_direct_conv_cu_18523c4018direct_conv_kernelEPKfS2_Pfiiiiiiiii' for 'sm_50'
+ptxas info    : Function properties for _ZN4lab447_GLOBAL__N__1dcc4b74_14_direct_conv_cu_18523c4018direct_conv_kernelEPKfS2_Pfiiiiiiiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers, 380 bytes cmem[0]
+ptxas info    : Compile time = 43.847 ms
